@@ -1,0 +1,8 @@
+{
+  "name": "AfriLingua AI",
+  "description": "African Language Preservation Tool using Gemini AI for transcription, translation, and explanation.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
